@@ -18,21 +18,21 @@ If you are developing a production application, we recommend using TypeScript wi
 =======
 # React Utility Dashboard
 
-A responsive React application featuring two simple utilities: a Counter and a Random Number Generator.
+A responsive React application featuring two useful utilities: a Counter and a Random Number Generator. Built using React functional components and the `useState` hook.
 
 ## Features
 
 ### 1. Counter
 - Starts at 0.
-- Increment and Decrement buttons.
+- Increment and Decrement functionality.
 - Prevents the counter from going below 0.
-- Reset button.
-- Displays "Minimum limit reached" when the counter is 0.
+- Reset button to return the counter to 0.
+- Displays "Minimum limit reached" when the counter value is 0.
 
 ### 2. Random Number Generator
 - Generates random integers between 1 and 100.
-- Displays a message before the first generation.
-- Generates a new number on every button click.
+- Displays "No number generated yet" before the first generation.
+- Generates a new random number each time the button is clicked.
 
 ## Technologies Used
 - React.js
@@ -51,41 +51,47 @@ A responsive React application featuring two simple utilities: a Counter and a R
 ## Project Structure
 
 ```text
-src/
-├── components/
-│   ├── Counter.jsx
-│   └── RandomNumber.jsx
-├── App.jsx
-├── App.css
-├── index.css
-└── main.jsx
+utility-dashboard/
+├── src/
+│   ├── components/
+│   │   ├── Counter.jsx
+│   │   └── RandomNumber.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
 ```
 
 ## Installation and Setup
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/kbanupriya7/react-utility-dashboard.git
+git clone https://github.com/kbanupriya7/utility-dashboard.git
 ```
 
-Navigate to the project folder:
+### 2. Navigate to the project folder
 
 ```bash
-cd react-utility-dashboard
+cd utility-dashboard
 ```
 
-Install dependencies:
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-Start the development server:
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
+
+Open the local URL displayed in your terminal to view the application.
 
 ## Author
 
